@@ -199,4 +199,4 @@ npm run dev
 
 ## Lisensi
 
-Project ini masih bersifat private/internal. Sesuaikan lisensi sebelum digunakan untuk distribusi publik.
+Maziya Qofi - 2026
